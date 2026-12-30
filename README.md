@@ -2,7 +2,7 @@
 
 > **Autonomous AI Code Governance Pipeline**
 
-Hey everyone! 👋 
+Hey everyone! 
 
 I built **ShadowGuard-Agent** to be an autonomous DevSecOps CI/CD gatekeeper. 
 
@@ -12,7 +12,7 @@ I built this tool to act as a strict, automated pipeline breaker. It scans incom
 
 ---
 
-## 🛠️ The Tech Stack
+##  The Tech Stack
 
 I wanted to build something that could actually run in a real CI/CD environment without being painfully slow or expensive. Here is how I built it:
 
@@ -24,7 +24,7 @@ I wanted to build something that could actually run in a real CI/CD environment 
 
 ---
 
-## 🏗️ Quick Overview of the Architecture
+##  Quick Overview of the Architecture
 
 The system is designed to be extremely fast and cost-effective. It's modeled as a **Directed Acyclic Graph (DAG)** with a single conditional back-edge for automated remediation.
 
@@ -42,7 +42,7 @@ Here is how the pipeline works:
 
 ---
 
-## 🚀 How to Run It Locally
+##  How to Run It Locally
 
 You can test this right now on your machine. I've included an `examples/` folder with intentionally vulnerable code so you can see the pipeline catch the errors and block execution.
 
